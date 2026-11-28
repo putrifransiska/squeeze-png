@@ -104,8 +104,6 @@ function nnOrder(colours) {
 
 const ORDERS = {
   count: (cs) => [...cs].sort((x, y) => y.count - x.count || x.word - y.word),
-  lum: (cs) => [...cs].sort((x, y) => lum(x) - lum(y) || x.word - y.word),
-  morton: (cs) => [...cs].sort((x, y) => mortonKey(x) - mortonKey(y) || x.word - y.word),
   nn: nnOrder,
 };
 
@@ -133,8 +131,8 @@ export function paletteForm(rgba, colours, order) {
   return { colourType: 3, bpp: 1, samples, plte, trns, filters: PALETTE_FILTERS, name: `palette/${order}` };
 }
 
-const PALETTE_FILTERS = [0, 1, 2, 4, 'minsum'];
-const CHANNEL_FILTERS = [0, 1, 2, 3, 4, 'minsum'];
+const PALETTE_FILTERS = [0, 1, 2, 4, 'rr'];
+const CHANNEL_FILTERS = [0, 1, 2, 3, 4, 'minsum', 'rr'];
 
 export function formsOf(rgba) {
   const { opaque, grey, colours } = analyse(rgba);
