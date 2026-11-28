@@ -1,0 +1,8 @@
+This entry ships these third-party components, each under its own licence:
+
+- vendor/libdeflate: libdeflate (MIT), https://github.com/ebiggers/libdeflate, built to WebAssembly by the
+  `libdeflate` npm package (MIT). Licence text in vendor/libdeflate/LICENSE.txt.
+- vendor/zopfli: Zopfli (Apache License 2.0), https://github.com/google/zopfli, built to WebAssembly by the
+  `@gfx/zopfli` npm package (Apache License 2.0). Licence text in vendor/zopfli/LICENSE.md.
+- vendor/zopfli/base64-js: base64-js (MIT), https://github.com/beatgammit/base64-js. Licence text in
+  vendor/zopfli/base64-js/LICENSE.
